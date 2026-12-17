@@ -1,0 +1,22 @@
+# Before launch
+
+- [ ] California Secretary of State business search (bizfile Online) for “PUL”, “Pul Mediation”, “PUL LLC”, “PUL Inc”
+- [ ] Sacramento County fictitious business name index
+- [ ] USPTO trademark search (Class 45, legal and mediation services; Class 41, training)
+- [ ] Domains: pulmediation.com, pul-mediation.com, thepul.com; matching social handles
+- [ ] Choose and register the name (fictitious business name, EIN, city licence) and secure the domain.
+- [ ] Re-brand the intake agreement, invitation letter and SOP from Ghuman Law Group to the new practice; remove any wording that the mediator will prepare documents “for filing with the court”.
+- [ ] Agree in writing with Ghuman Law Group how matters are split: no mediating for the firm’s current or former clients, and no referral fees between the two.
+- [ ] Add a written safety-screening checklist for family cases to the SOP.
+- [ ] Buy mediator professional liability (E&O) insurance.
+- [ ] Obtain written sanction from the Government of Pakistan for private practice while on leave, and confirm with USC’s international student office how to report self-employment on OPT.
+- [ ] Have the Urdu, Hindi and Punjabi summaries translated by a native speaker, not machine-translated.
+- [ ] Approve fees, cancellation and reduced-fee policy.
+- [ ] Verify biography, legal copy, privacy notice and safety workflow.
+- [ ] Configure and test secure intake destination and retention/access policies.
+- [ ] Provide approved full-profile URL if desired.
+- [ ] Verify hosting, TLS, reverse proxy and rate limits.
+- [ ] Use a Vercel plan that permits commercial use; confirm privacy and data-processing arrangements.
+- [ ] Configure production-only secrets and canonical HTTPS origin; verify preview intake is disabled.
+- [ ] Configure and test shared firewall rate limiting before setting `INTAKE_RATE_LIMIT_READY=true`.
+- [ ] Perform deployed routing, intake delivery and failure smoke tests with synthetic data.
